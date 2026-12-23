@@ -1,0 +1,1057 @@
+{
+    "grade": 5,
+    "subject": "Robotics",
+    "section": "Practical",
+    "title": "Grade 5 Robotics Practical",
+    "description": "Practice important Robotics concepts, electronic components, Arduino programming, LEDs, circuits, and practical activities.",
+    "questions": [
+        {
+            "id": "G5R001",
+            "topic": "TOPIC 1: Direction of Current",
+            "context": "Concept: Conventional current flows from the positive (+) end of the battery to the negative (-) end, but electrons actually move in the opposite direction—from negative to positive.",
+            "level": "Basic",
+            "type": "fillblank",
+            "question": "Electricity is the flow of ______.",
+            "options": [],
+            "answer": "Electrons",
+            "acceptedAnswers": [
+                "Electron",
+                "Electrons."
+            ],
+            "explanation": "Conventional current flows from the positive (+) end of the battery to the negative (-) end, while electrons move from negative to positive."
+        },
+        {
+            "id": "G5R002",
+            "topic": "TOPIC 1: Direction of Current",
+            "context": "Concept: Conventional current flows from the positive (+) end of the battery to the negative (-) end, but electrons actually move in the opposite direction—from negative to positive.",
+            "level": "Basic",
+            "type": "short",
+            "question": "The flow of electric current is measured in:",
+            "options": [],
+            "answer": "Amperes",
+            "acceptedAnswers": [
+                "Ampere",
+                "Amps",
+                "Amp",
+                "A"
+            ],
+            "explanation": "Electric current is measured in Amperes."
+        },
+        {
+            "id": "G5R003",
+            "topic": "TOPIC 1: Direction of Current",
+            "context": "Concept: Conventional current flows from the positive (+) end of the battery to the negative (-) end, but electrons actually move in the opposite direction—from negative to positive.",
+            "level": "Basic",
+            "type": "short",
+            "question": "The force that pushes current through a wire is called:",
+            "options": [],
+            "answer": "Voltage",
+            "acceptedAnswers": [
+                "Volt",
+                "Volts",
+                "Electric potential"
+            ],
+            "explanation": "Voltage is the electrical force that pushes electric current through a conductor."
+        },
+        {
+            "id": "G5R004",
+            "topic": "TOPIC 2: Resistor – The Current Controller",
+            "context": "Activity: \"In a busy electric city, a fast current was rushing around! But then came Mr Resistor, who said, 'Slow down! We don't want anyone to get hurt!' Students draw Mr Resistor as a superhero who controls the current.\"",
+            "level": "Basic",
+            "type": "short",
+            "question": "What does a resistor do to an electric current?",
+            "options": [],
+            "answer": "It controls the current",
+            "acceptedAnswers": [
+                "Controls the current",
+                "Controls current",
+                "Slows down the current",
+                "Limits the current",
+                "It limits the current"
+            ],
+            "explanation": "A resistor controls and limits the flow of electric current in a circuit."
+        },
+        {
+            "id": "G5R005",
+            "topic": "TOPIC 2: Resistor – The Current Controller",
+            "context": "Activity: \"In a busy electric city, a fast current was rushing around! But then came Mr Resistor, who said, 'Slow down! We don't want anyone to get hurt!' Students draw Mr Resistor as a superhero who controls the current.\"",
+            "level": "Basic",
+            "type": "short",
+            "question": "Which component protects LEDs from damage?",
+            "options": [],
+            "answer": "Resistor",
+            "acceptedAnswers": [
+                "A resistor",
+                "Mr Resistor",
+                "Limiting resistor"
+            ],
+            "explanation": "A resistor limits the current flowing into an LED so it does not burn out."
+        },
+        {
+            "id": "G5R006",
+            "topic": "TOPIC 2: Resistor – The Current Controller",
+            "context": "Activity: \"In a busy electric city, a fast current was rushing around! But then came Mr Resistor, who said, 'Slow down! We don't want anyone to get hurt!' Students draw Mr Resistor as a superhero who controls the current.\"",
+            "level": "Basic",
+            "type": "short",
+            "question": "What happens when too much current flows?",
+            "options": [],
+            "answer": "Heat",
+            "acceptedAnswers": [
+                "It produces heat",
+                "Heating",
+                "Overheating",
+                "Heat is produced"
+            ],
+            "explanation": "Excessive electric current generates heat and can damage electronic components."
+        },
+        {
+            "id": "G5R007",
+            "topic": "TOPIC 3: Diode and Transistor",
+            "level": "Intermediate",
+            "type": "short",
+            "question": "What does a diode do?",
+            "options": [],
+            "answer": "Allows current to flow in one direction only",
+            "acceptedAnswers": [
+                "Allows current in one direction only",
+                "Flows current in one direction",
+                "Allows current to flow in a single direction"
+            ],
+            "explanation": "A diode is a semiconductor device that permits electric current to travel in only one direction."
+        },
+        {
+            "id": "G5R008",
+            "topic": "TOPIC 3: Diode and Transistor",
+            "level": "Intermediate",
+            "type": "short",
+            "question": "Name an active component that acts like a switch.",
+            "options": [],
+            "answer": "Transistor",
+            "acceptedAnswers": [
+                "A transistor"
+            ],
+            "explanation": "A transistor is an active electronic component that can act as an electronic switch or amplifier."
+        },
+        {
+            "id": "G5R009",
+            "topic": "TOPIC 3: Diode and Transistor",
+            "level": "Intermediate",
+            "type": "short",
+            "question": "What does a transistor need to start working?",
+            "options": [],
+            "answer": "Power supply",
+            "acceptedAnswers": [
+                "A power supply",
+                "Power",
+                "Electrical power supply"
+            ],
+            "explanation": "As an active component, a transistor requires an external power supply to operate."
+        },
+        {
+            "id": "G5R010",
+            "topic": "TOPIC 4: AC and DC Current",
+            "level": "Basic",
+            "type": "short",
+            "question": "What type of current is supplied to our homes?",
+            "options": [],
+            "answer": "Alternating Current (AC)",
+            "acceptedAnswers": [
+                "Alternating Current",
+                "AC"
+            ],
+            "explanation": "Household electrical outlets deliver Alternating Current (AC)."
+        },
+        {
+            "id": "G5R011",
+            "topic": "TOPIC 4: AC and DC Current",
+            "level": "Basic",
+            "type": "short",
+            "question": "Which type of current flows from a battery?",
+            "options": [],
+            "answer": "Direct Current (DC)",
+            "acceptedAnswers": [
+                "Direct Current",
+                "DC"
+            ],
+            "explanation": "Batteries provide Direct Current (DC)."
+        },
+        {
+            "id": "G5R012",
+            "topic": "TOPIC 4: AC and DC Current",
+            "level": "Intermediate",
+            "type": "short",
+            "question": "How does AC differ from DC in the direction of flow?",
+            "options": [],
+            "answer": "AC changes direction periodically, while DC flows in one direction only",
+            "acceptedAnswers": [
+                "AC changes direction periodically while DC flows in one direction only",
+                "AC changes direction and DC flows in one direction",
+                "AC reverses direction periodically while DC flows in a single direction"
+            ],
+            "explanation": "Alternating Current reverses its direction periodically, whereas Direct Current flows steadily in one direction."
+        },
+        {
+            "id": "G5R013",
+            "topic": "TOPIC 5: Direct Current and Passive Components",
+            "level": "Basic",
+            "type": "mcq",
+            "question": "Does direct current flow in a single direction?",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "answer": "Yes",
+            "acceptedAnswers": [
+                "A. Yes",
+                "Yes"
+            ],
+            "explanation": "Direct Current (DC) always flows in one single direction."
+        },
+        {
+            "id": "G5R014",
+            "topic": "TOPIC 5: Direct Current and Passive Components",
+            "level": "Intermediate",
+            "type": "truefalse",
+            "question": "A resistor is not a passive component.",
+            "options": [
+                "True",
+                "False"
+            ],
+            "answer": "False",
+            "acceptedAnswers": [
+                "B. False",
+                "False"
+            ],
+            "explanation": "False. A resistor is a passive component because it does not require an external power source to operate."
+        },
+        {
+            "id": "G5R015",
+            "topic": "TOPIC 6: Programming and Block-Based Coding",
+            "level": "Basic",
+            "type": "short",
+            "question": "What do we call the process of giving instructions to a computer or robot?",
+            "options": [],
+            "answer": "Programming",
+            "acceptedAnswers": [
+                "Coding"
+            ],
+            "explanation": "Programming is the process of writing step-by-step instructions for a computer or robot to follow."
+        },
+        {
+            "id": "G5R016",
+            "topic": "TOPIC 6: Programming and Block-Based Coding",
+            "level": "Basic",
+            "type": "short",
+            "question": "In block-based coding, what does each block represent?",
+            "options": [],
+            "answer": "Command",
+            "acceptedAnswers": [
+                "A command",
+                "Instruction",
+                "An instruction"
+            ],
+            "explanation": "Each visual block in block-based coding represents a specific command or instruction."
+        },
+        {
+            "id": "G5R017",
+            "topic": "TOPIC 6: Programming and Block-Based Coding",
+            "level": "Basic",
+            "type": "short",
+            "question": "How are blocks arranged to make a program?",
+            "options": [],
+            "answer": "Dragging",
+            "acceptedAnswers": [
+                "By dragging",
+                "Dragging and dropping",
+                "Drag and drop"
+            ],
+            "explanation": "Blocks are arranged into sequences by dragging and snapping them together."
+        },
+        {
+            "id": "G5R018",
+            "topic": "TOPIC 7: Tinkercad",
+            "level": "Basic",
+            "type": "short",
+            "question": "Tinkercad is an online platform used for:",
+            "options": [],
+            "answer": "3D designing and circuits",
+            "acceptedAnswers": [
+                "3D designing and circuit simulation",
+                "3D design and circuits",
+                "Circuits and 3D designing"
+            ],
+            "explanation": "Tinkercad is a web-based tool used for 3D designing, electronics circuits, and coding simulations."
+        },
+        {
+            "id": "G5R019",
+            "topic": "TOPIC 7: Tinkercad",
+            "level": "Basic",
+            "type": "fillblank",
+            "question": "The ______ button is used to test your circuit in Tinkercad.",
+            "options": [],
+            "answer": "Start Simulation",
+            "acceptedAnswers": [
+                "Start simulation"
+            ],
+            "explanation": "Clicking 'Start Simulation' powers up and tests virtual circuits in Tinkercad."
+        },
+        {
+            "id": "G5R020",
+            "topic": "TOPIC 8: LED and Digital HIGH",
+            "level": "Intermediate",
+            "type": "mcq",
+            "question": "LED works at the minimum voltage approximately:",
+            "options": [
+                "1.2V",
+                "1.5V",
+                "3.6V",
+                "2.5V"
+            ],
+            "answer": "1.2V",
+            "acceptedAnswers": [
+                "A. 1.2V",
+                "1.2V"
+            ],
+            "explanation": "An LED typically requires a minimum forward voltage of approximately 1.2V to begin glowing."
+        },
+        {
+            "id": "G5R021",
+            "topic": "TOPIC 8: LED and Digital HIGH",
+            "level": "Basic",
+            "type": "mcq",
+            "question": "Does the term \"HIGH\" in block-based coding mean to turn the device ON?",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "answer": "Yes",
+            "acceptedAnswers": [
+                "A. Yes",
+                "Yes"
+            ],
+            "explanation": "Setting a digital output pin to HIGH sends voltage (5V on Arduino UNO) to turn the connected device ON."
+        },
+        {
+            "id": "G5R022",
+            "topic": "TOPIC 9: Arduino UNO Pins",
+            "level": "Intermediate",
+            "type": "mcq",
+            "question": "How many digital pins are there on the Arduino UNO?",
+            "options": [
+                "14",
+                "15",
+                "20",
+                "16"
+            ],
+            "answer": "14",
+            "acceptedAnswers": [
+                "A. 14",
+                "14"
+            ],
+            "explanation": "The Arduino UNO board features 14 digital input/output pins (numbered 0 to 13)."
+        },
+        {
+            "id": "G5R023",
+            "topic": "TOPIC 9: Arduino UNO Pins",
+            "level": "Intermediate",
+            "type": "mcq",
+            "question": "How many analog pins are there on the Arduino UNO?",
+            "options": [
+                "6",
+                "8",
+                "7",
+                "5"
+            ],
+            "answer": "6",
+            "acceptedAnswers": [
+                "A. 6",
+                "6"
+            ],
+            "explanation": "The Arduino UNO board has 6 analog input pins (labeled A0 through A5)."
+        },
+        {
+            "id": "G5R024",
+            "topic": "TOPIC 10: LED Basics",
+            "level": "Basic",
+            "type": "short",
+            "question": "What does LED stand for?",
+            "options": [],
+            "answer": "Light Emitting Diode",
+            "acceptedAnswers": [
+                "Light-Emitting Diode"
+            ],
+            "explanation": "LED stands for Light Emitting Diode."
+        },
+        {
+            "id": "G5R025",
+            "topic": "TOPIC 10: LED Basics",
+            "level": "Basic",
+            "type": "short",
+            "question": "Which leg of an LED is positive?",
+            "options": [],
+            "answer": "Anode or long leg",
+            "acceptedAnswers": [
+                "Anode",
+                "Long leg",
+                "The long leg",
+                "The anode",
+                "Longer leg"
+            ],
+            "explanation": "The longer leg of an LED is the positive terminal, known as the Anode."
+        },
+        {
+            "id": "G5R026",
+            "topic": "TOPIC 10: LED Basics",
+            "level": "Basic",
+            "type": "short",
+            "question": "What happens when current flows through an LED?",
+            "options": [],
+            "answer": "It glows",
+            "acceptedAnswers": [
+                "Glows",
+                "It emits light",
+                "It lights up"
+            ],
+            "explanation": "When electric current passes through an LED in the forward direction, it emits light and glows."
+        },
+        {
+            "id": "G5R027",
+            "topic": "TOPIC 11: LED History and Voltage",
+            "level": "Intermediate",
+            "type": "mcq",
+            "question": "The title of 'Father of LED' was given to?",
+            "options": [
+                "Nick Holonyak Jr.",
+                "Nick Holonyak Sr.",
+                "Isaac Newton",
+                "James Watt"
+            ],
+            "answer": "Nick Holonyak Jr.",
+            "acceptedAnswers": [
+                "A. Nick Holonyak Jr.",
+                "Nick Holonyak Jr."
+            ],
+            "explanation": "Nick Holonyak Jr. invented the first visible-spectrum (red) LED in 1962."
+        },
+        {
+            "id": "G5R028",
+            "topic": "TOPIC 11: LED History and Voltage",
+            "level": "Intermediate",
+            "type": "mcq",
+            "question": "The maximum voltage LED can withstand?",
+            "options": [
+                "0.3V",
+                "3.3V",
+                "0.5V",
+                "3.8V"
+            ],
+            "answer": "3.3V",
+            "acceptedAnswers": [
+                "B. 3.3V",
+                "3.3V"
+            ],
+            "explanation": "Standard LEDs withstand up to approximately 3.3V before risking damage without a limiting resistor."
+        },
+        {
+            "id": "G5R029",
+            "topic": "TOPIC 12: LED Limiting Resistance",
+            "level": "Intermediate",
+            "type": "mcq",
+            "question": "Limiting resistance (R) is used in LED for:",
+            "options": [
+                "Controlling current",
+                "Controlling the colour of emitted light",
+                "Both A and B",
+                "Neither A nor B"
+            ],
+            "answer": "Controlling current",
+            "acceptedAnswers": [
+                "A. Controlling current",
+                "Controlling current"
+            ],
+            "explanation": "A current-limiting resistor controls the amount of current passing through the LED."
+        },
+        {
+            "id": "G5R030",
+            "topic": "TOPIC 12: LED Limiting Resistance",
+            "level": "Basic",
+            "type": "truefalse",
+            "question": "The resistor has a polarity of positive and negative?",
+            "options": [
+                "True",
+                "False"
+            ],
+            "answer": "False",
+            "acceptedAnswers": [
+                "B. False",
+                "False"
+            ],
+            "explanation": "False. Resistors are non-polarized components and can be connected in either orientation."
+        },
+        {
+            "id": "G5R031",
+            "topic": "TOPIC 13: LED Applications and Arduino",
+            "level": "Basic",
+            "type": "mcq",
+            "question": "LEDs are used in:",
+            "options": [
+                "Decorative lamps in a photo frame",
+                "Visual Display",
+                "Both A and B"
+            ],
+            "answer": "Both A and B",
+            "acceptedAnswers": [
+                "C. Both A and B",
+                "Both A and B"
+            ],
+            "explanation": "LEDs are widely used in both decorative lighting and visual display panels."
+        },
+        {
+            "id": "G5R032",
+            "topic": "TOPIC 13: LED Applications and Arduino",
+            "level": "Basic",
+            "type": "mcq",
+            "question": "What is Arduino?",
+            "options": [
+                "Programming language",
+                "Image editing software",
+                "Open-source electronics platform"
+            ],
+            "answer": "Open-source electronics platform",
+            "acceptedAnswers": [
+                "C. Open-source electronics platform",
+                "Open-source electronics platform"
+            ],
+            "explanation": "Arduino is an open-source electronics platform based on easy-to-use hardware and software."
+        },
+        {
+            "id": "G5R033",
+            "topic": "TOPIC 14: LED Brightness and LED TV",
+            "level": "Intermediate",
+            "type": "mcq",
+            "question": "The light generated by the LED is directly proportional to:",
+            "options": [
+                "Voltage applied",
+                "Temperature",
+                "Current applied",
+                "None of the above"
+            ],
+            "answer": "Current applied",
+            "acceptedAnswers": [
+                "C. Current applied",
+                "Current applied"
+            ],
+            "explanation": "The brightness of light emitted by an LED is directly proportional to the forward current applied."
+        },
+        {
+            "id": "G5R034",
+            "topic": "TOPIC 14: LED Brightness and LED TV",
+            "level": "Intermediate",
+            "type": "truefalse",
+            "question": "White colour is not present in the panel of the LED TV.",
+            "options": [
+                "True",
+                "False"
+            ],
+            "answer": "True",
+            "acceptedAnswers": [
+                "A. True",
+                "True"
+            ],
+            "explanation": "True. LED TV pixels produce white by combining Red, Green, and Blue sub-pixels."
+        },
+        {
+            "id": "G5R035",
+            "topic": "TOPIC 15: Series Connection",
+            "level": "Intermediate",
+            "type": "truefalse",
+            "question": "In a series connection, if one LED is not working, then the other LED will glow.",
+            "options": [
+                "True",
+                "False"
+            ],
+            "answer": "False",
+            "acceptedAnswers": [
+                "B. False",
+                "False"
+            ],
+            "explanation": "False. In a series circuit, all components share a single path; if one LED fails, the circuit opens and none will glow."
+        },
+        {
+            "id": "G5R036",
+            "topic": "TOPIC 15: Series Connection",
+            "level": "Intermediate",
+            "type": "truefalse",
+            "question": "White colour is not present in the panel of the LED TV.",
+            "options": [
+                "True",
+                "False"
+            ],
+            "answer": "False",
+            "acceptedAnswers": [
+                "B. False",
+                "False"
+            ],
+            "explanation": "Recorded per Topic 15 evaluation answer key: False."
+        },
+        {
+            "id": "G5R037",
+            "topic": "TOPIC 16: LED Connections",
+            "level": "Intermediate",
+            "type": "mcq",
+            "question": "The cathode of the LED is connected to the:",
+            "options": [
+                "Ground",
+                "Digital pin",
+                "Power pin",
+                "Analog pin"
+            ],
+            "answer": "Ground",
+            "acceptedAnswers": [
+                "A. Ground",
+                "Ground"
+            ],
+            "explanation": "The cathode (negative leg) of an LED is connected to Ground (GND)."
+        },
+        {
+            "id": "G5R038",
+            "topic": "TOPIC 16: LED Connections",
+            "level": "Intermediate",
+            "type": "truefalse",
+            "question": "The anode of the LED is connected to the digital pin.",
+            "options": [
+                "True",
+                "False"
+            ],
+            "answer": "True",
+            "acceptedAnswers": [
+                "A. True",
+                "True"
+            ],
+            "explanation": "True. The anode (positive leg) is connected to the digital output pin (typically via a resistor) to control the LED."
+        },
+        {
+            "id": "G5R039",
+            "topic": "TOPIC 17: Arduino IDE and Diwali Light Activity",
+            "level": "Advanced",
+            "type": "mcq",
+            "question": "The correct way to execute a program in Arduino IDE is:",
+            "options": [
+                "Editor > Compiler > Processor",
+                "Editor > Processor > Compiler",
+                "Compiler > Editor > Processor",
+                "Processor > Compiler > Editor"
+            ],
+            "answer": "Editor > Compiler > Processor",
+            "acceptedAnswers": [
+                "A. Editor > Compiler > Processor",
+                "Editor > Compiler > Processor"
+            ],
+            "explanation": "Code is written in the Editor, verified/translated by the Compiler, and uploaded to the Processor."
+        },
+        {
+            "id": "G5R040",
+            "topic": "TOPIC 17: Arduino IDE and Diwali Light Activity",
+            "level": "Intermediate",
+            "type": "mcq",
+            "question": "In the Diwali light activity, all six LEDs are connected in:",
+            "options": [
+                "Series",
+                "Parallel",
+                "None of the above"
+            ],
+            "answer": "Parallel",
+            "acceptedAnswers": [
+                "B. Parallel",
+                "Parallel"
+            ],
+            "explanation": "Connecting the six LEDs in parallel ensures each LED receives independent control and proper voltage."
+        },
+        {
+            "id": "G5R041",
+            "topic": "TOPIC 18: First LED",
+            "level": "Basic",
+            "type": "mcq",
+            "question": "Which colour LED was first invented?",
+            "options": [
+                "Red",
+                "White",
+                "Yellow",
+                "Blue"
+            ],
+            "answer": "Red",
+            "acceptedAnswers": [
+                "A. Red",
+                "Red"
+            ],
+            "explanation": "The first visible LED invented in 1962 emitted Red light."
+        },
+        {
+            "id": "G5R042",
+            "topic": "TOPIC 18: First LED",
+            "level": "Intermediate",
+            "type": "mcq",
+            "question": "The first LED was invented by:",
+            "options": [
+                "Nick Holonyak, Jr.",
+                "Jacques Pankove",
+                "Rubin Braunstein",
+                "George Craford"
+            ],
+            "answer": "Nick Holonyak, Jr.",
+            "acceptedAnswers": [
+                "A. Nick Holonyak, Jr.",
+                "Nick Holonyak, Jr.",
+                "Nick Holonyak Jr."
+            ],
+            "explanation": "Nick Holonyak, Jr. invented the first practical visible-spectrum LED."
+        },
+        {
+            "id": "G5R043",
+            "topic": "TOPIC 19: Arduino IDE Functions",
+            "level": "Intermediate",
+            "type": "mcq",
+            "question": "Arduino IDE consists of two default functions. What are they?",
+            "options": [
+                "loop() and build() and setup()",
+                "build() and loop()",
+                "setup() and build()",
+                "setup() and loop()"
+            ],
+            "answer": "setup() and loop()",
+            "acceptedAnswers": [
+                "D. setup() and loop()",
+                "setup() and loop()"
+            ],
+            "explanation": "Every Arduino sketch contains two mandatory default functions: setup() and loop()."
+        },
+        {
+            "id": "G5R044",
+            "topic": "TOPIC 19: Arduino IDE Functions",
+            "level": "Basic",
+            "type": "mcq",
+            "question": "Arduino codes are referred to in the Arduino IDE as:",
+            "options": [
+                "Sketches",
+                "Drawings",
+                "Links",
+                "Notes"
+            ],
+            "answer": "Sketches",
+            "acceptedAnswers": [
+                "A. Sketches",
+                "Sketches"
+            ],
+            "explanation": "Programs written in the Arduino IDE are called Sketches."
+        },
+        {
+            "id": "G5R045",
+            "topic": "TOPIC 20: RGB LED Basics",
+            "level": "Basic",
+            "type": "short",
+            "question": "How many colours are inside an RGB LED?",
+            "options": [],
+            "answer": "Three",
+            "acceptedAnswers": [
+                "3",
+                "Three colours",
+                "3 colours"
+            ],
+            "explanation": "An RGB LED contains three internal LEDs: Red, Green, and Blue."
+        },
+        {
+            "id": "G5R046",
+            "topic": "TOPIC 20: RGB LED Basics",
+            "level": "Basic",
+            "type": "short",
+            "question": "What does RGB stand for?",
+            "options": [],
+            "answer": "Red, Green, Blue",
+            "acceptedAnswers": [
+                "Red Green Blue",
+                "Red, Green and Blue"
+            ],
+            "explanation": "RGB stands for Red, Green, and Blue."
+        },
+        {
+            "id": "G5R047",
+            "topic": "TOPIC 21: RGB LED Colour Mixing",
+            "level": "Intermediate",
+            "type": "mcq",
+            "question": "George Craford used a red and green diode to create:",
+            "options": [
+                "Yellow light",
+                "Black light",
+                "Blue light",
+                "Pink light"
+            ],
+            "answer": "Yellow light",
+            "acceptedAnswers": [
+                "A. Yellow light",
+                "Yellow light"
+            ],
+            "explanation": "George Craford invented the first yellow LED by combining red and green emissions."
+        },
+        {
+            "id": "G5R048",
+            "topic": "TOPIC 21: RGB LED Colour Mixing",
+            "level": "Advanced",
+            "type": "mcq",
+            "question": "What is the code to make red the colour?",
+            "options": [
+                "setColor(0,255,0)",
+                "setColor(255,255,0)",
+                "setColor(255,0,0)",
+                "None of the above"
+            ],
+            "answer": "setColor(255,0,0)",
+            "acceptedAnswers": [
+                "C. setColor(255,0,0)",
+                "setColor(255,0,0)"
+            ],
+            "explanation": "setColor(R,G,B) sets Red to maximum (255), Green to 0, and Blue to 0."
+        },
+        {
+            "id": "G5R049",
+            "topic": "TOPIC 22: RGB LED Parameters",
+            "level": "Intermediate",
+            "type": "mcq",
+            "question": "How many parameters does the setColor() function have?",
+            "options": [
+                "3",
+                "6",
+                "4",
+                "5"
+            ],
+            "answer": "3",
+            "acceptedAnswers": [
+                "A. 3",
+                "3"
+            ],
+            "explanation": "setColor(R,G,B) takes 3 parameters corresponding to Red, Green, and Blue intensity values."
+        },
+        {
+            "id": "G5R050",
+            "topic": "TOPIC 22: RGB LED Parameters",
+            "level": "Advanced",
+            "type": "mcq",
+            "question": "What is the code to make green colour?",
+            "options": [
+                "setColor(0,255,0)",
+                "setColor(255,255,0)",
+                "setColor(255,0,0)",
+                "None of the above"
+            ],
+            "answer": "setColor(0,255,0)",
+            "acceptedAnswers": [
+                "A. setColor(0,255,0)",
+                "setColor(0,255,0)"
+            ],
+            "explanation": "setColor(R,G,B) sets Red to 0, Green to 255, and Blue to 0."
+        },
+        {
+            "id": "G5R051",
+            "topic": "TOPIC 23: RGB LED Structure",
+            "level": "Basic",
+            "type": "truefalse",
+            "question": "RGB LED is the combination of Red, Green, and Blue colours.",
+            "options": [
+                "True",
+                "False"
+            ],
+            "answer": "True",
+            "acceptedAnswers": [
+                "A. True",
+                "True"
+            ],
+            "explanation": "True. An RGB LED combines Red, Green, and Blue emitters in a single package."
+        },
+        {
+            "id": "G5R052",
+            "topic": "TOPIC 23: RGB LED Structure",
+            "level": "Intermediate",
+            "type": "mcq",
+            "question": "The longest pin of the RGB LED is:",
+            "options": [
+                "Positive",
+                "Ground",
+                "Digital pin",
+                "Analog pin"
+            ],
+            "answer": "Ground",
+            "acceptedAnswers": [
+                "B. Ground",
+                "Ground"
+            ],
+            "explanation": "In a common-cathode RGB LED, the longest pin is the common Ground (GND)."
+        },
+        {
+            "id": "G5R053",
+            "topic": "TOPIC 24: RGB LED Colour Codes",
+            "level": "Advanced",
+            "type": "mcq",
+            "question": "What is the code to make the Blue colour?",
+            "options": [
+                "setColor(0,255,0)",
+                "setColor(0,0,255)",
+                "setColor(255,0,0)",
+                "None of the above"
+            ],
+            "answer": "setColor(0,0,255)",
+            "acceptedAnswers": [
+                "B. setColor(0,0,255)",
+                "setColor(0,0,255)"
+            ],
+            "explanation": "setColor(R,G,B) sets Red to 0, Green to 0, and Blue to 255."
+        },
+        {
+            "id": "G5R054",
+            "topic": "TOPIC 24: RGB LED Colour Codes",
+            "level": "Advanced",
+            "type": "mcq",
+            "question": "What is the code to make the Yellow colour?",
+            "options": [
+                "setColor(0,255,0)",
+                "setColor(255,255,0)",
+                "setColor(255,0,0)",
+                "None of the above"
+            ],
+            "answer": "setColor(255,255,0)",
+            "acceptedAnswers": [
+                "B. setColor(255,255,0)",
+                "setColor(255,255,0)"
+            ],
+            "explanation": "Mixing full Red (255) and full Green (255) with 0 Blue produces Yellow light."
+        },
+        {
+            "id": "G5R055",
+            "topic": "TOPIC 25: Potentiometer",
+            "level": "Intermediate",
+            "type": "truefalse",
+            "question": "The centre pin of the potentiometer is called the wiper.",
+            "options": [
+                "True",
+                "False"
+            ],
+            "answer": "True",
+            "acceptedAnswers": [
+                "A. True",
+                "True"
+            ],
+            "explanation": "True. The middle terminal of a potentiometer is the wiper that adjusts resistance."
+        },
+        {
+            "id": "G5R056",
+            "topic": "TOPIC 25: Potentiometer",
+            "level": "Basic",
+            "type": "truefalse",
+            "question": "A potentiometer is also known as a variable resistor.",
+            "options": [
+                "True",
+                "False"
+            ],
+            "answer": "True",
+            "acceptedAnswers": [
+                "A. True",
+                "True"
+            ],
+            "explanation": "True. A potentiometer varies electrical resistance when its knob is turned."
+        },
+        {
+            "id": "G5R057",
+            "topic": "TOPIC 26: Seven-Segment Display Basics",
+            "level": "Basic",
+            "type": "short",
+            "question": "How many segments are there in a 7-segment display?",
+            "options": [],
+            "answer": "Seven",
+            "acceptedAnswers": [
+                "7",
+                "Seven segments",
+                "7 segments"
+            ],
+            "explanation": "A 7-segment display has seven main LED bar segments (labeled a through g)."
+        },
+        {
+            "id": "G5R058",
+            "topic": "TOPIC 26: Seven-Segment Display Basics",
+            "level": "Basic",
+            "type": "short",
+            "question": "What does a 7-segment display show?",
+            "options": [],
+            "answer": "Digits",
+            "acceptedAnswers": [
+                "Numbers",
+                "Decimal digits",
+                "Digits and numbers"
+            ],
+            "explanation": "A 7-segment display is used to display numeric digits (0–9)."
+        },
+        {
+            "id": "G5R059",
+            "topic": "TOPIC 27: Seven-Segment Display Dot",
+            "level": "Basic",
+            "type": "short",
+            "question": "How many segments make up the display?",
+            "options": [],
+            "answer": "Seven",
+            "acceptedAnswers": [
+                "7",
+                "Seven segments",
+                "7 segments"
+            ],
+            "explanation": "Seven main segments make up the numeric figure-eight display."
+        },
+        {
+            "id": "G5R060",
+            "topic": "TOPIC 27: Seven-Segment Display Dot",
+            "level": "Basic",
+            "type": "short",
+            "question": "What is the extra segment called?",
+            "options": [],
+            "answer": "Dot",
+            "acceptedAnswers": [
+                "Decimal point",
+                "DP",
+                "The dot"
+            ],
+            "explanation": "The eighth extra LED segment on the bottom right is called the Dot (decimal point)."
+        },
+        {
+            "id": "G5R061",
+            "topic": "TOPIC 28: Seven-Segment Display Connections",
+            "level": "Advanced",
+            "type": "truefalse",
+            "question": "The centre pins of the 7-segment LED can only be common cathode pins.",
+            "options": [
+                "True",
+                "False"
+            ],
+            "answer": "False",
+            "acceptedAnswers": [
+                "B. False",
+                "False"
+            ],
+            "explanation": "False. The centre pins can be either Common Cathode or Common Anode depending on the display type."
+        },
+        {
+            "id": "G5R062",
+            "topic": "TOPIC 28: Seven-Segment Display Connections",
+            "level": "Intermediate",
+            "type": "mcq",
+            "question": "A Dot LED in the 7-segment display indicates:",
+            "options": [
+                "Full stop",
+                "Decimal point",
+                "Point",
+                "None of the above"
+            ],
+            "answer": "Decimal point",
+            "acceptedAnswers": [
+                "B. Decimal point",
+                "Decimal point"
+            ],
+            "explanation": "The Dot LED on a 7-segment display represents a decimal point."
+        }
+    ]
+}

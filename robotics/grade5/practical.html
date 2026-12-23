@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Grade 5 Robotics Practical - Interactive Question Bank and Practice Quiz on UsmanCSR.">
+    <title>Grade 5 Robotics Practical | UsmanCSR</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Shared Master Stylesheet (Relative Path from robotics/grade5/) -->
+    <link rel="stylesheet" href="../../css/master.css">
+</head>
+<body data-page="quiz-dashboard" data-json-path="../../data/grade5-robotics-practical.json">
+
+    <!-- ==================== DASHBOARD HEADER ==================== -->
+    <header class="glass-nav sticky-top">
+        <div class="container">
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+                <!-- Logo & Breadcrumb -->
+                <div class="d-flex align-items-center gap-3">
+                    <a class="navbar-brand brand-logo d-flex align-items-center gap-2" href="../../index.html">
+                        <span class="brand-icon"><i class="bi bi-cpu-fill"></i></span>
+                        <span class="brand-text">Usman<span class="text-cyan">CSR</span></span>
+                    </a>
+                    <div class="d-none d-md-flex align-items-center gap-2 border-start border-theme ps-3">
+                        <span class="badge bg-primary-subtle text-primary-emphasis rounded-pill px-3 py-2 fw-bold">
+                            Grade 5
+                        </span>
+                        <span class="badge bg-info-subtle text-info-emphasis rounded-pill px-3 py-2 fw-bold">
+                            Robotics Practical
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Right Actions: Back to Robotics & Theme Toggle -->
+                <div class="d-flex align-items-center gap-2">
+                    <a href="../../index.html#subjects" class="btn btn-outline-tech btn-sm px-3 py-2">
+                        <i class="bi bi-arrow-left me-1"></i> Back to Robotics
+                    </a>
+                    <button class="btn btn-icon theme-toggle-btn" id="themeToggle" aria-label="Toggle Dark/Light Mode" title="Switch Theme">
+                        <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main class="py-4 py-md-5">
+        <div class="container">
+
+            <!-- Introduction Card -->
+            <section class="glass-card p-4 p-md-5 mb-4 position-relative overflow-hidden">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-8">
+                        <div class="d-flex flex-wrap gap-2 mb-2">
+                            <span class="section-tag mb-0">Grade 5 • Robotics • Practical</span>
+                            <span class="badge bg-success-subtle text-success-emphasis rounded-pill px-3 py-2 align-self-center" id="loadedCountBadge">
+                                Loading...
+                            </span>
+                        </div>
+                        <h1 class="h2 fw-extrabold mb-2" id="bankTitle">Grade 5 – Robotics Practical</h1>
+                        <p class="text-secondary mb-0" id="bankDescription">
+                            Practice important Robotics concepts, electronic components, Arduino programming, LEDs, circuits, and practical activities.
+                        </p>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <!-- Question Mode Switcher -->
+                        <label class="d-block small fw-bold text-uppercase text-muted-custom mb-2">Select Learning Mode</label>
+                        <div class="mode-toggle-group" role="group" aria-label="Question Mode Switcher">
+                            <button type="button" class="mode-btn active" id="modeRevisionBtn">
+                                <i class="bi bi-book me-1"></i> Revision Mode
+                            </button>
+                            <button type="button" class="mode-btn" id="modeQuizBtn">
+                                <i class="bi bi-patch-check me-1"></i> Quiz Mode
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dashboard Statistics -->
+                <div class="row g-3 mt-4 pt-3 border-top border-theme">
+                    <div class="col-6 col-md">
+                        <div class="dashboard-stat-card">
+                            <div class="stat-label">Total Questions</div>
+                            <div class="stat-value text-primary" id="statTotal">0</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md">
+                        <div class="dashboard-stat-card">
+                            <div class="stat-label">Questions Attempted</div>
+                            <div class="stat-value text-info" id="statAttempted">0</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md">
+                        <div class="dashboard-stat-card">
+                            <div class="stat-label">Correct Answers</div>
+                            <div class="stat-value text-success" id="statCorrect">0</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md">
+                        <div class="dashboard-stat-card">
+                            <div class="stat-label">Remaining Questions</div>
+                            <div class="stat-value text-warning" id="statRemaining">0</div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md">
+                        <div class="dashboard-stat-card">
+                            <div class="stat-label">Current Score</div>
+                            <div class="stat-value" id="statScore">0%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="mt-4">
+                    <div class="d-flex justify-content-between small fw-semibold text-muted-custom mb-1">
+                        <span>Session Progress</span>
+                        <span id="qNumberIndicator">Question 0 of 0</span>
+                    </div>
+                    <div class="quiz-progress-wrap">
+                        <div class="quiz-progress-bar" id="quizProgressBar" style="width: 0%;"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Loading State -->
+            <div id="quizLoadingState" class="glass-card p-5 text-center">
+                <div class="spinner-border text-primary mb-3" role="status">
+                    <span class="visually-hidden">Loading questions...</span>
+                </div>
+                <h2 class="h5 fw-bold">Loading Grade 5 Robotics Practical Question Bank...</h2>
+                <p class="small text-muted-custom mb-0">Fetching structured educational data from JSON.</p>
+            </div>
+
+            <!-- Error State -->
+            <div id="quizErrorState" class="glass-card p-4 p-md-5 border-danger d-none" role="alert">
+                <div class="d-flex align-items-start gap-3">
+                    <i class="bi bi-exclamation-triangle-fill text-danger fs-2"></i>
+                    <div id="quizErrorMessage"></div>
+                </div>
+            </div>
+
+            <!-- ==================== ACTIVE WORKSPACE ==================== -->
+            <div id="quizWorkspace" class="d-none">
+
+                <!-- Quiz Control Panel -->
+                <section class="glass-card p-3 p-md-4 mb-4" aria-label="Quiz Control Panel">
+                    <div class="row g-3 align-items-end">
+                        <!-- Level Selection -->
+                        <div class="col-sm-6 col-lg-3">
+                            <label for="levelFilterSelect" class="form-label small fw-bold text-muted-custom mb-1">
+                                <i class="bi bi-bar-chart-steps me-1"></i> Difficulty Level
+                            </label>
+                            <select id="levelFilterSelect" class="form-select short-answer-input py-2">
+                                <option value="all" selected>All Levels</option>
+                                <option value="Basic">Level 1 – Basic</option>
+                                <option value="Intermediate">Level 2 – Intermediate</option>
+                                <option value="Advanced">Level 3 – Advanced</option>
+                            </select>
+                        </div>
+
+                        <!-- Question Batch Selection -->
+                        <div class="col-sm-6 col-lg-3">
+                            <label for="batchSizeSelect" class="form-label small fw-bold text-muted-custom mb-1">
+                                <i class="bi bi-collection me-1"></i> Question Batch
+                            </label>
+                            <select id="batchSizeSelect" class="form-select short-answer-input py-2">
+                                <option value="10">10 Questions</option>
+                                <option value="20">20 Questions</option>
+                                <option value="50">50 Questions</option>
+                                <option value="all" selected>All Questions</option>
+                            </select>
+                        </div>
+
+                        <!-- Shuffle & Global Answer Toggle -->
+                        <div class="col-lg-6 d-flex flex-wrap gap-2 justify-content-lg-end">
+                            <button type="button" class="btn btn-outline-tech py-2 px-3" id="shuffleQuestionsBtn">
+                                <i class="bi bi-shuffle me-1"></i> Shuffle Questions
+                            </button>
+
+                            <button type="button" class="btn btn-outline-tech py-2 px-3" id="toggleAllAnswersBtn">
+                                <i class="bi bi-eye-fill me-1"></i> Show All Answers
+                            </button>
+
+                            <button type="button" class="btn btn-primary-glow py-2 px-3 d-none" id="submitQuizBtn">
+                                <i class="bi bi-send-check-fill me-1"></i> Submit Quiz
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Active Question Card -->
+                <section class="question-card mb-4" aria-live="polite">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pb-3 mb-3 border-bottom border-theme">
+                        <div class="d-flex flex-wrap align-items-center gap-2">
+                            <span class="topic-badge" id="qTopicBadge">Topic</span>
+                            <span class="level-badge" id="qLevelBadge">Level</span>
+                            <span class="badge bg-secondary-subtle text-secondary-emphasis rounded-pill px-3 py-2" id="qTypeBadge">Type</span>
+                        </div>
+                        <span class="small fw-semibold" id="answerVisIndicator">
+                            <i class="bi bi-eye-slash-fill me-1"></i> Answer Hidden
+                        </span>
+                    </div>
+
+                    <!-- Optional Topic Concept / Activity Note -->
+                    <div class="context-callout mb-3 d-none" id="qContextBox"></div>
+
+                    <!-- Question Prompt -->
+                    <h2 class="question-text mb-4" id="qText">Question text loads here...</h2>
+
+                    <!-- Options or Text Input Area -->
+                    <div id="qInteractionArea" class="mb-4"></div>
+
+                    <!-- Individual Action Buttons -->
+                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-3 border-top border-theme">
+                        <div class="d-flex flex-wrap gap-2">
+                            <button type="button" class="btn btn-outline-tech btn-sm px-3 py-2" id="toggleSingleAnswerBtn">
+                                <i class="bi bi-eye me-1"></i> Show Answer
+                            </button>
+                            <button type="button" class="btn btn-cyan-glow btn-sm px-3 py-2 d-none" id="checkSingleAnswerBtn">
+                                <i class="bi bi-check2-circle me-1"></i> Check Answer
+                            </button>
+                        </div>
+
+                        <!-- Previous / Next Navigation -->
+                        <div class="d-flex gap-2">
+                            <button type="button" class="btn btn-outline-tech px-3 py-2" id="prevQuestionBtn">
+                                <i class="bi bi-chevron-left me-1"></i> Previous Question
+                            </button>
+                            <button type="button" class="btn btn-primary-glow px-3 py-2" id="nextQuestionBtn">
+                                Next Question <i class="bi bi-chevron-right ms-1"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Individual Answer Reveal & Quiz Feedback Containers -->
+                    <div id="singleFeedbackBox" class="d-none"></div>
+                    <div id="singleAnswerBox" class="answer-reveal-box mt-3 d-none"></div>
+                </section>
+
+                <!-- Quick Question Navigator Grid -->
+                <section class="glass-card p-3 p-md-4">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="small fw-bold text-uppercase text-muted-custom">Question Navigator</span>
+                        <span class="small text-muted-custom">Jump to any question</span>
+                    </div>
+                    <div class="d-flex flex-wrap gap-2" id="questionNavPills"></div>
+                </section>
+            </div>
+
+            <!-- ==================== QUIZ RESULTS & PERFORMANCE PANEL ==================== -->
+            <section id="quizResultsPanel" class="d-none">
+                <div class="glass-card p-4 p-md-5 text-center mb-4">
+                    <span class="section-tag">Assessment Summary</span>
+                    <h2 class="display-6 fw-bold mb-2" id="resPerformanceMsg">Excellent!</h2>
+                    <p class="text-muted-custom mb-4">Here is your performance breakdown for Grade 5 Robotics Practical.</p>
+
+                    <div class="row g-3 justify-content-center mb-4">
+                        <div class="col-6 col-md-2">
+                            <div class="dashboard-stat-card">
+                                <div class="stat-label">Total</div>
+                                <div class="stat-value text-primary" id="resTotal">0</div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-2">
+                            <div class="dashboard-stat-card">
+                                <div class="stat-label">Correct</div>
+                                <div class="stat-value text-success" id="resCorrect">0</div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-2">
+                            <div class="dashboard-stat-card">
+                                <div class="stat-label">Incorrect</div>
+                                <div class="stat-value text-danger" id="resIncorrect">0</div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-2">
+                            <div class="dashboard-stat-card">
+                                <div class="stat-label">Unanswered</div>
+                                <div class="stat-value text-secondary" id="resUnanswered">0</div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-3">
+                            <div class="dashboard-stat-card border-cyan-glow">
+                                <div class="stat-label">Final Score</div>
+                                <div class="stat-value text-info" id="resPercentage">0%</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <button type="button" class="btn btn-primary-glow px-4 py-2" id="retryQuizBtn">
+                            <i class="bi bi-arrow-repeat me-1"></i> Retry Quiz
+                        </button>
+                        <button type="button" class="btn btn-cyan-glow px-4 py-2" id="reviewAnswersBtn">
+                            <i class="bi bi-list-check me-1"></i> Review Answers
+                        </button>
+                        <button type="button" class="btn btn-outline-tech px-4 py-2" id="backToQuestionsBtn">
+                            <i class="bi bi-arrow-left me-1"></i> Back to Questions
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Detailed Question Review List -->
+                <div id="resultsReviewContainer">
+                    <h3 class="h5 fw-bold mb-3">Detailed Question Review</h3>
+                    <div id="resultsReviewList"></div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Shared Master JavaScript (Relative Path from robotics/grade5/) -->
+    <script src="../../js/master.js"></script>
+</body>
+</html>

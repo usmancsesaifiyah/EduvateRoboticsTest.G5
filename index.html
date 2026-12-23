@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="UsmanCSR - Personal Computer Science & Robotics Educational Portal. Explore, Create, Innovate.">
+    <title>UsmanCSR | Personal Computer Science & Robotics Educational Portal</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Shared Master Stylesheet -->
+    <link rel="stylesheet" href="css/master.css">
+</head>
+<body data-page="home">
+
+    <!-- ==================== NAVIGATION BAR ==================== -->
+    <nav class="navbar navbar-expand-lg sticky-top glass-nav" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand brand-logo d-flex align-items-center gap-2" href="index.html">
+                <span class="brand-icon"><i class="bi bi-cpu-fill"></i></span>
+                <span class="brand-text">Usman<span class="text-cyan">CSR</span></span>
+            </a>
+
+            <div class="d-flex align-items-center gap-2 order-lg-3">
+                <!-- Theme Toggle Button -->
+                <button class="btn btn-icon theme-toggle-btn" id="themeToggle" aria-label="Toggle Dark/Light Mode" title="Switch Theme">
+                    <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+                </button>
+
+                <!-- Mobile Hamburger Menu -->
+                <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="bi bi-list fs-2"></i>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse order-lg-2" id="navbarContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 position-relative" id="navMenu">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home" data-nav="home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about" data-nav="about">About Me</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#subjects" data-nav="computer-science" data-subject-focus="cs">Computer Science</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#subjects" data-nav="robotics" data-subject-focus="robotics">Robotics</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#resources" data-nav="resources">Resources</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" data-nav="contact">Contact</a>
+                    </li>
+                    <!-- Animated Active Nav Indicator -->
+                    <div class="nav-indicator d-none d-lg-block" id="navIndicator"></div>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <header id="home" class="hero-section position-relative overflow-hidden">
+        <!-- Animated Tech Background & Floating Elements -->
+        <div class="hero-bg-grid"></div>
+        <div class="floating-tech-elements" aria-hidden="true">
+            <div class="float-badge badge-1"><i class="bi bi-code-slash"></i> <span>setup()</span></div>
+            <div class="float-badge badge-2"><i class="bi bi-robot"></i> <span>Arduino UNO</span></div>
+            <div class="float-badge badge-3"><i class="bi bi-lightning-charge-fill"></i> <span>5V DC</span></div>
+            <div class="float-badge badge-4"><i class="bi bi-braces"></i> <span>loop()</span></div>
+            <div class="float-badge badge-5"><i class="bi bi-motherboard"></i> <span>IoT &amp; Sensors</span></div>
+            <div class="circuit-node node-1"></div>
+            <div class="circuit-node node-2"></div>
+            <div class="circuit-node node-3"></div>
+        </div>
+
+        <div class="container position-relative z-2 py-5">
+            <div class="row align-items-center min-vh-75 py-4">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="welcome-pill mb-4 animate-fade-up">
+                        <i class="bi bi-stars text-cyan me-2"></i>
+                        <span>Welcome to UsmanCSR Educational Portal</span>
+                    </div>
+
+                    <h1 class="hero-title mb-3 animate-fade-up delay-1">
+                        Explore. <span class="gradient-text">Create.</span> Innovate.
+                    </h1>
+
+                    <p class="hero-subtitle mb-4 animate-fade-up delay-2">
+                        Making Computer Science and Robotics Simple, Practical and Interesting.
+                    </p>
+
+                    <p class="hero-intro mx-auto mb-5 animate-fade-up delay-3">
+                        An interactive, grade-wise learning hub designed for students and young innovators to master coding logic, electronic circuits, microcontrollers, and hands-on robotics experiments.
+                    </p>
+
+                    <div class="d-flex flex-wrap justify-content-center gap-3 animate-fade-up delay-4">
+                        <a href="#subjects" class="btn btn-primary-glow btn-lg px-4 py-3" data-subject-focus="cs">
+                            <i class="bi bi-laptop me-2"></i>Explore Computer Science
+                        </a>
+                        <a href="#subjects" class="btn btn-cyan-glow btn-lg px-4 py-3" data-subject-focus="robotics">
+                            <i class="bi bi-robot me-2"></i>Explore Robotics
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== ABOUT ME / INTERACTIVE PROFILE ==================== -->
+    <section id="about" class="section-padding position-relative overflow-hidden">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="section-tag">Educator &amp; Innovator</span>
+                <h2 class="section-title">About Me</h2>
+                <p class="section-desc">
+                    Scroll here or click on my profile photograph to launch the interactive information bubbles.
+                </p>
+            </div>
+
+            <!-- Interactive Profile Hub -->
+            <div class="profile-interactive-stage mx-auto" id="profileStage">
+                <!-- Floating Ambient Particles -->
+                <div class="profile-particles" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span>
+                </div>
+
+                <!-- 12 Interactive Bubbles Container (Populated dynamically from JS Config) -->
+                <div class="bubbles-orbit" id="profileBubblesContainer" aria-label="Personal Information Categories"></div>
+
+                <!-- Center Circular Photograph -->
+                <div class="profile-frame-wrapper" id="profileTrigger" role="button" tabindex="0" aria-label="Click to replay profile bubble animation" title="Click to launch/replay interactive info bubbles">
+                    <div class="glowing-ring"></div>
+                    <div class="profile-photo-circle">
+                        <img src="assets/images/usman-profile.jpg"
+                             alt="Usman - Computer Science and Robotics Educator"
+                             class="profile-img"
+                             onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 200 200%22><defs><linearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22><stop offset=%220%25%22 stop-color=%22%230a192f%22/><stop offset=%22100%25%22 stop-color=%22%230077ff%22/></linearGradient></defs><rect width=%22200%22 height=%22200%22 fill=%22url(%23g)%22/><circle cx=%22100%22 cy=%2276%22 r=%2236%22 fill=%22%2300d4ff%22 opacity=%220.9%22/><path d=%22M40 175 C40 135, 160 135, 160 175%22 fill=%22%2300d4ff%22 opacity=%220.9%22/><text x=%22100%22 y=%22192%22 font-family=%22sans-serif%22 font-size=%2212%22 fill=%22white%22 text-anchor=%22middle%22>UsmanCSR</text></svg>';">
+                    </div>
+                    <span class="profile-click-hint"><i class="bi bi-hand-index-thumb me-1"></i>Click Photo</span>
+                </div>
+            </div>
+
+            <!-- Expanded Bubble Detail Card Modal/Panel -->
+            <div class="bubble-detail-overlay" id="bubbleDetailOverlay" aria-hidden="true">
+                <div class="bubble-detail-card glass-card" id="bubbleDetailCard" role="dialog" aria-modal="true">
+                    <button type="button" class="btn-close-bubble" id="closeBubbleDetail" aria-label="Close details">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                    <div class="detail-icon-wrap mb-3" id="detailIconWrap">
+                        <i class="bi bi-person-badge" id="detailIcon"></i>
+                    </div>
+                    <span class="detail-category-badge mb-2" id="detailCategory">Category</span>
+                    <h3 class="detail-value mb-3" id="detailValue">Information</h3>
+                    <p class="detail-note text-muted-custom mb-4" id="detailNote"></p>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary-glow d-none" id="detailLink">
+                        <span>Open Link</span> <i class="bi bi-box-arrow-up-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Educator Introduction Summary -->
+            <div class="row justify-content-center mt-5">
+                <div class="col-lg-8">
+                    <div class="glass-card p-4 p-md-5 text-center">
+                        <h3 class="h4 fw-bold mb-3">Inspiring the Next Generation of Makers &amp; Coders</h3>
+                        <p class="mb-0 text-muted-custom">
+                            At <strong>UsmanCSR</strong>, complex technological concepts are transformed into engaging, hands-on learning journeys. Whether building your very first LED circuit in Tinkercad or writing structured algorithms in Computer Science, every lesson is crafted to spark curiosity and real-world problem-solving skills.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SUBJECT SELECTION & GRADE ARCHITECTURE ==================== -->
+    <section id="subjects" class="section-padding bg-subtle">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="section-tag">Curriculum Pathways</span>
+                <h2 class="section-title">Choose Your Subject</h2>
+                <p class="section-desc">
+                    Select a subject below to explore Grade 1 to Grade 10 modules, featuring dedicated Theory and Practical learning portals.
+                </p>
+            </div>
+
+            <!-- Two Large Subject Cards -->
+            <div class="row g-4 mb-5">
+                <!-- Subject 1: Computer Science -->
+                <div class="col-lg-6">
+                    <div class="subject-card cs-card h-100" id="cardCS">
+                        <div class="subject-card-bg"></div>
+                        <div class="subject-card-content d-flex flex-column h-100">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="subject-icon-box">
+                                    <i class="bi bi-terminal-fill"></i>
+                                </div>
+                                <span class="badge-pill-tech">Grades 1 – 10</span>
+                            </div>
+                            <h3 class="subject-title">COMPUTER SCIENCE</h3>
+                            <p class="subject-text flex-grow-1">
+                                Master computational thinking, block-based &amp; text-based programming, algorithms, digital literacy, web technologies, and software fundamentals across ten structured grade levels.
+                            </p>
+                            <div class="mt-4 pt-2">
+                                <button type="button" class="btn btn-subject-explore" data-toggle-grades="computer-science">
+                                    <span>Explore Computer Science Grades</span>
+                                    <i class="bi bi-arrow-right-circle-fill ms-2"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Subject 2: Robotics -->
+                <div class="col-lg-6">
+                    <div class="subject-card robotics-card h-100" id="cardRobotics">
+                        <div class="subject-card-bg"></div>
+                        <div class="subject-card-content d-flex flex-column h-100">
+                            <div class="d-flex justify-content-between align-items-start mb-4">
+                                <div class="subject-icon-box cyan-box">
+                                    <i class="bi bi-robot"></i>
+                                </div>
+                                <span class="badge-pill-tech cyan-pill">Grades 1 – 10</span>
+                            </div>
+                            <h3 class="subject-title">ROBOTICS</h3>
+                            <p class="subject-text flex-grow-1">
+                                Dive into basic electronics, LEDs, resistors, sensors, Arduino UNO programming, Tinkercad circuit simulations, and real-world physical computing projects.
+                            </p>
+                            <div class="mt-4 pt-2">
+                                <button type="button" class="btn btn-subject-explore btn-cyan-mode" data-toggle-grades="robotics">
+                                    <span>Explore Robotics Grades</span>
+                                    <i class="bi bi-arrow-right-circle-fill ms-2"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Grade 1-10 Drawer / Explorer -->
+            <div class="grade-explorer-panel glass-card p-4 p-md-5" id="gradeExplorerPanel">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 pb-4 mb-4 border-bottom border-theme">
+                    <div>
+                        <span class="section-tag mb-1" id="explorerSubjectBadge">ROBOTICS CURRICULUM</span>
+                        <h3 class="h4 fw-bold mb-0" id="explorerSubjectTitle">Robotics — Select a Grade (1 to 10)</h3>
+                    </div>
+                    <div class="btn-group subject-switcher" role="group" aria-label="Switch Subject">
+                        <button type="button" class="btn btn-switch" data-switch-subject="computer-science">
+                            <i class="bi bi-laptop me-1"></i> Computer Science
+                        </button>
+                        <button type="button" class="btn btn-switch active" data-switch-subject="robotics">
+                            <i class="bi bi-robot me-1"></i> Robotics
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Grade 1 to Grade 10 Grid -->
+                <div class="row g-3 mb-4" id="gradesGrid">
+                    <!-- Rendered dynamically by master.js for Grades 1-10 -->
+                </div>
+
+                <!-- Selected Grade: THEORY & PRACTICAL Cards -->
+                <div class="grade-sections-view p-4 rounded-4" id="gradeSectionsView">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+                        <div>
+                            <h4 class="h5 fw-bold mb-1" id="selectedGradeHeading">Robotics → Grade 5</h4>
+                            <p class="small text-muted-custom mb-0">Choose a learning section below. Each section opens in a dedicated tab.</p>
+                        </div>
+                        <span class="badge bg-primary-subtle text-primary-emphasis px-3 py-2 rounded-pill" id="selectedGradeStatus">
+                            <i class="bi bi-check-circle-fill me-1"></i> Practical Module Live
+                        </span>
+                    </div>
+
+                    <div class="row g-4 mt-1">
+                        <!-- THEORY CARD -->
+                        <div class="col-md-6">
+                            <div class="section-choice-card h-100">
+                                <div class="d-flex align-items-center gap-3 mb-3">
+                                    <div class="choice-icon theory-icon">
+                                        <i class="bi bi-book-half"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="fw-bold mb-0">1. THEORY</h5>
+                                        <span class="small text-muted-custom" id="theoryPathLabel">robotics/grade5/theory.html</span>
+                                    </div>
+                                </div>
+                                <p class="small text-muted-custom mb-4">
+                                    Conceptual notes, definitions, diagrams, and foundational theoretical questions for structured classroom revision.
+                                </p>
+                                <!-- Actual HTML Anchor Link with target="_blank" -->
+                                <a href="robotics/grade5/theory.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline-tech w-100" id="theoryAnchorLink">
+                                    <span>Open Theory Section</span>
+                                    <i class="bi bi-box-arrow-up-right ms-2"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- PRACTICAL CARD -->
+                        <div class="col-md-6">
+                            <div class="section-choice-card practical-highlight h-100">
+                                <div class="d-flex align-items-center justify-content-between mb-3">
+                                    <div class="d-flex align-items-center gap-3">
+                                        <div class="choice-icon practical-icon">
+                                            <i class="bi bi-cpu"></i>
+                                        </div>
+                                        <div>
+                                            <h5 class="fw-bold mb-0">2. PRACTICAL</h5>
+                                            <span class="small text-muted-custom" id="practicalPathLabel">robotics/grade5/practical.html</span>
+                                        </div>
+                                    </div>
+                                    <span class="live-dot-badge" id="practicalLiveBadge">ACTIVE</span>
+                                </div>
+                                <p class="small text-muted-custom mb-4">
+                                    Interactive question bank, circuit logic, Arduino UNO sketches, hands-on activities, and self-paced practice quizzes.
+                                </p>
+                                <!-- Actual HTML Anchor Link with target="_blank" -->
+                                <a href="robotics/grade5/practical.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary-glow w-100" id="practicalAnchorLink">
+                                    <span>Open Practical Section</span>
+                                    <i class="bi bi-box-arrow-up-right ms-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FEATURED RESOURCES SECTION ==================== -->
+    <section id="resources" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="section-tag">Interactive Learning</span>
+                <h2 class="section-title">Featured Practice Modules</h2>
+                <p class="section-desc">
+                    Jump directly into our active interactive assessments and structured JSON-powered question banks.
+                </p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6 col-lg-5">
+                    <div class="glass-card p-4 h-100 d-flex flex-column border-cyan-glow">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-info text-dark fw-semibold px-3 py-2 rounded-pill">
+                                <i class="bi bi-lightning-fill me-1"></i> Featured Live Module
+                            </span>
+                            <span class="small font-monospace text-muted-custom">28 Topics</span>
+                        </div>
+                        <h3 class="h5 fw-bold mb-2">Grade 5 – Robotics Practical</h3>
+                        <p class="small text-muted-custom flex-grow-1 mb-4">
+                            Complete interactive question bank covering Current Flow, Resistors, Diodes, Transistors, AC/DC, Block Coding, Tinkercad, LEDs, Arduino UNO, RGB LEDs, Potentiometers, and 7-Segment Displays.
+                        </p>
+                        <a href="robotics/grade5/practical.html" target="_blank" rel="noopener noreferrer" class="btn btn-cyan-glow w-100">
+                            <i class="bi bi-play-circle-fill me-2"></i>Launch Grade 5 Robotics Practical
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-5">
+                    <div class="glass-card p-4 h-100 d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-secondary-subtle text-secondary-emphasis fw-semibold px-3 py-2 rounded-pill">
+                                <i class="bi bi-layers-fill me-1"></i> Dual Study Modes
+                            </span>
+                            <span class="small font-monospace text-muted-custom">JSON Powered</span>
+                        </div>
+                        <h3 class="h5 fw-bold mb-2">Revision Mode &amp; Quiz Mode</h3>
+                        <p class="small text-muted-custom flex-grow-1 mb-4">
+                            Study at your own pace with instant answer toggles and explanations in Revision Mode, or test your mastery with shuffled batches, difficulty levels, and automated scoring in Quiz Mode.
+                        </p>
+                        <a href="#subjects" class="btn btn-outline-tech w-100">
+                            <i class="bi bi-grid-3x3-gap-fill me-2"></i>Browse All Grades (1–10)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER & CONTACT ==================== -->
+    <footer id="contact" class="site-footer pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom border-footer">
+                <!-- Branding -->
+                <div class="col-lg-4">
+                    <a class="navbar-brand brand-logo d-inline-flex align-items-center gap-2 mb-3" href="index.html">
+                        <span class="brand-icon"><i class="bi bi-cpu-fill"></i></span>
+                        <span class="brand-text text-white">Usman<span class="text-cyan">CSR</span></span>
+                    </a>
+                    <p class="footer-text mb-3">
+                        Personal Computer Science &amp; Robotics Educational Portal. Making technology education simple, practical, and engaging for every learner.
+                    </p>
+                    <div class="d-flex gap-2" id="footerSocialLinks">
+                        <!-- Social links rendered cleanly from editable profile config -->
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-6 col-md-4 col-lg-2 offset-lg-1">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Me</a></li>
+                        <li><a href="#subjects">Subjects</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                    </ul>
+                </div>
+
+                <!-- Subject Links -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <h4 class="footer-heading">Subject Portals</h4>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="robotics/grade5/practical.html" target="_blank" rel="noopener noreferrer">Grade 5 Robotics Practical</a></li>
+                        <li><a href="robotics/grade5/theory.html" target="_blank" rel="noopener noreferrer">Grade 5 Robotics Theory</a></li>
+                        <li><a href="computer-science/grade5/practical.html" target="_blank" rel="noopener noreferrer">Grade 5 CS Practical</a></li>
+                        <li><a href="computer-science/grade1/theory.html" target="_blank" rel="noopener noreferrer">Grade 1 CS Theory</a></li>
+                    </ul>
+                </div>
+
+                <!-- Back to Top -->
+                <div class="col-md-4 col-lg-2 text-md-end">
+                    <h4 class="footer-heading">Navigation</h4>
+                    <button type="button" class="btn btn-back-top" id="backToTopBtn" aria-label="Back to top">
+                        <i class="bi bi-arrow-up-short fs-5"></i> Back to Top
+                    </button>
+                </div>
+            </div>
+
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center pt-4 gap-2">
+                <p class="footer-copy mb-0">
+                    &copy; <span id="currentYear">2026</span> <strong>UsmanCSR</strong>. All Rights Reserved.
+                </p>
+                <p class="footer-copy mb-0">
+                    Built with HTML5, CSS3, Bootstrap 5 &amp; Vanilla JavaScript.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Shared Master JavaScript -->
+    <script src="js/master.js"></script>
+</body>
+</html>
